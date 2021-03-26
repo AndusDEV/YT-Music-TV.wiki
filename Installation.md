@@ -1,4 +1,4 @@
-First check if you have an android TV, or just normal one that has no apps or doesn't support APK files. You can check it [like that]()
+First check if you have an android TV, or just normal one that has no apps or doesn't support APK files.
 
 If you have Android TV, follow these instructions:
 1. [Download newest release](https://github.com/AndusDEV/YT-Music-TV/releases/latest)
